@@ -112,6 +112,12 @@ def main(src, out):
         if not os.path.isdir(os.path.join(src, d)):
             sys.exit('source folder is missing ' + d + '/; download the full artifact before building')
     t = open(os.path.join(src, 'index.html'), encoding='utf-8').read()
+    # Artifact downloads can arrive wrapped in the viewer's own lowercase
+    # document skeleton; keep only the real page inside it.
+    if t.startswith('<!doctype html>') and '<!DOCTYPE html>' in t:
+        t = t[t.index('<!DOCTYPE html>'):]
+        if t.rstrip().endswith('</body></html>\n</body></html>'):
+            t = t.rstrip()[:-len('\n</body></html>')]
 
     m = re.search(r'(<script type="application/json" id="members-data">)(.*?)(</script>)', t, re.S)
     if not m:
