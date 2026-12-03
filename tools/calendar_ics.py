@@ -7,11 +7,15 @@ build.py calls add_calendar(t, out): it writes calendar.ics from the page's
 Run on its own to refresh an already built copy:  python3 tools/calendar_ics.py .
 """
 import hashlib, json, os, re, sys
+from urllib.parse import quote
 from datetime import date, datetime, timedelta, timezone
 
 SITE = 'https://rotarykn.github.io'
 FEED = SITE + '/calendar.ics'
 CALNAME = '高雄北區扶輪社行事曆'
+# The club's public Google Calendar that tools/gcal_sync.py writes to. When set, the
+# 「訂閱到 Google 日曆」 button adds that calendar (updates within minutes) instead of calendar.ics.
+GCAL_PUBLIC_ID = ''
 
 # Same labels and keyword rules as the page's CATN / calCat().
 CATN = {'dist': '地區活動', 'svc': '社區服務', 'spk': '專題演講', 'fam': '眷屬聯誼', 'club': '社內活動',
@@ -78,15 +82,13 @@ def ymd(s):
         return None
 
 
-def build_ics(cal):
-    now = datetime.now(timezone.utc).strftime('%Y%m%dT%H%M%SZ')
-    L = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//rotarykn.github.io//calendar//ZH-TW', 'CALSCALE:GREGORIAN',
-         'METHOD:PUBLISH', 'X-WR-CALNAME:' + CALNAME, 'X-WR-TIMEZONE:Asia/Taipei',
-         'X-WR-CALDESC:' + esc(cal.get('title') or CALNAME), 'REFRESH-INTERVAL;VALUE=DURATION:PT6H',
-         'X-PUBLISHED-TTL:PT6H',
-         'BEGIN:VTIMEZONE', 'TZID:Asia/Taipei', 'BEGIN:STANDARD', 'DTSTART:19700101T000000',
-         'TZOFFSETFROM:+0800', 'TZOFFSETTO:+0800', 'TZNAME:CST', 'END:STANDARD', 'END:VTIMEZONE']
-    seen, n = {}, 0
+def events(cal):
+    """The calendar as a list of dicts shared by calendar.ics and the Google Calendar sync.
+
+    id: stable 20-char hex id (valid as a Google Calendar event id); start/end: date (all-day,
+    end exclusive) or naive datetime in Asia/Taipei.
+    """
+    out, seen = [], {}
     for x in cal.get('ev') or []:
         d = ymd(x.get('d') or '')
         if not d or x.get('tbd'):
@@ -96,7 +98,7 @@ def build_ics(cal):
         k = cal_cat(x)
         key = '%s|%s|%s' % (x['d'], k, head)
         seen[key] = seen.get(key, 0) + 1
-        uid = hashlib.sha1(('%s|%d' % (key, seen[key])).encode('utf-8')).hexdigest()[:20] + '@rotarykn.github.io'
+        eid = hashlib.sha1(('%s|%d' % (key, seen[key])).encode('utf-8')).hexdigest()[:20]
         summary = re.sub(r'^\s*[0-2]?\d[:：][0-5]\d\s*|\s*[0-2]?\d[:：][0-5]\d\s*$', '', head) or head
         if k == 'mtg':
             summary = '例會' + ('（第%s次）' % x['no'] if x.get('no') else '') + ('：' + head if head not in ('待公告', '例會時間') else '')
@@ -108,7 +110,6 @@ def build_ics(cal):
         if t:
             desc.append(t)
         desc.append('網站行事曆：' + SITE + '/#cal')
-        L += ['BEGIN:VEVENT', 'UID:' + uid, 'DTSTAMP:' + now]
         e = ymd(x.get('e') or '')
         tm = None if (e and e > d) else cal_times(x, d)
         if tm:
@@ -120,21 +121,43 @@ def build_ics(cal):
                 end = datetime(d.year, d.month, d.day, min(eh, 23), em)
             if not end or end <= start:
                 end = start + timedelta(hours=2)
-            L += ['DTSTART;TZID=Asia/Taipei:' + start.strftime('%Y%m%dT%H%M%S'),
-                  'DTEND;TZID=Asia/Taipei:' + end.strftime('%Y%m%dT%H%M%S')]
         else:
-            last = e if (e and e > d) else d
-            L += ['DTSTART;VALUE=DATE:' + d.strftime('%Y%m%d'),
-                  'DTEND;VALUE=DATE:' + (last + timedelta(days=1)).strftime('%Y%m%d'),
-                  'TRANSP:TRANSPARENT']
-        L += ['SUMMARY:' + esc(summary), 'DESCRIPTION:' + esc('\n'.join(desc)), 'CATEGORIES:' + esc(CATN[k])]
-        if (x.get('p') or '').strip():
-            L.append('LOCATION:' + esc(x['p'].strip()))
-        L.append('URL:' + SITE + '/#cal')
-        L.append('END:VEVENT')
-        n += 1
+            start, end = d, (e if (e and e > d) else d) + timedelta(days=1)
+        out.append({'id': eid, 'cat': k, 'summary': summary, 'description': '\n'.join(desc),
+                    'location': (x.get('p') or '').strip(), 'start': start, 'end': end})
+    return out
+
+
+def build_ics(cal):
+    now = datetime.now(timezone.utc).strftime('%Y%m%dT%H%M%SZ')
+    L = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//rotarykn.github.io//calendar//ZH-TW', 'CALSCALE:GREGORIAN',
+         'METHOD:PUBLISH', 'X-WR-CALNAME:' + CALNAME, 'X-WR-TIMEZONE:Asia/Taipei',
+         'X-WR-CALDESC:' + esc(cal.get('title') or CALNAME), 'REFRESH-INTERVAL;VALUE=DURATION:PT6H',
+         'X-PUBLISHED-TTL:PT6H',
+         'BEGIN:VTIMEZONE', 'TZID:Asia/Taipei', 'BEGIN:STANDARD', 'DTSTART:19700101T000000',
+         'TZOFFSETFROM:+0800', 'TZOFFSETTO:+0800', 'TZNAME:CST', 'END:STANDARD', 'END:VTIMEZONE']
+    evs = events(cal)
+    for v in evs:
+        L += ['BEGIN:VEVENT', 'UID:' + v['id'] + '@rotarykn.github.io', 'DTSTAMP:' + now]
+        if isinstance(v['start'], datetime):
+            L += ['DTSTART;TZID=Asia/Taipei:' + v['start'].strftime('%Y%m%dT%H%M%S'),
+                  'DTEND;TZID=Asia/Taipei:' + v['end'].strftime('%Y%m%dT%H%M%S')]
+        else:
+            L += ['DTSTART;VALUE=DATE:' + v['start'].strftime('%Y%m%d'),
+                  'DTEND;VALUE=DATE:' + v['end'].strftime('%Y%m%d'), 'TRANSP:TRANSPARENT']
+        L += ['SUMMARY:' + esc(v['summary']), 'DESCRIPTION:' + esc(v['description']), 'CATEGORIES:' + esc(CATN[v['cat']])]
+        if v['location']:
+            L.append('LOCATION:' + esc(v['location']))
+        L += ['URL:' + SITE + '/#cal', 'END:VEVENT']
     L.append('END:VCALENDAR')
-    return '\r\n'.join(fold(l) for l in L) + '\r\n', n
+    return '\r\n'.join(fold(l) for l in L) + '\r\n', len(evs)
+
+
+def cal_data(t):
+    m = re.search(r'<script type="application/json" id="cal-data">(.*?)</script>', t, re.S)
+    if not m:
+        sys.exit('build: could not find cal-data')
+    return json.loads(m.group(1).replace('<\\/', '</'))
 
 
 SUB_BAR = (
@@ -149,7 +172,7 @@ SUB_BAR = (
     '#cal .calsubs code{word-break:break-all;font-size:13px}'
     '</style>'
     '<div class="calsubs">'
-    '<a class="gcal" href="https://calendar.google.com/calendar/render?cid=' + FEED.replace('https://', 'webcal://') + '" target="_blank" rel="noopener">📅 訂閱到 Google 日曆</a>'
+    '<a class="gcal" href="https://calendar.google.com/calendar/render?cid=' + (quote(GCAL_PUBLIC_ID, safe='') if GCAL_PUBLIC_ID else FEED.replace('https://', 'webcal://')) + '" target="_blank" rel="noopener">📅 訂閱到 Google 日曆</a>'
     '<a href="' + FEED.replace('https://', 'webcal://') + '">iPhone／Outlook 訂閱</a>'
     '<button type="button" onclick="(function(b){var u=\'' + FEED + '\';'
     'function ok(){b.textContent=\'✓ 已複製\';setTimeout(function(){b.textContent=\'複製訂閱網址\'},2000)}'
@@ -165,13 +188,14 @@ SUB_BAR = (
 
 
 def add_calendar(t, out):
-    m = re.search(r'<script type="application/json" id="cal-data">(.*?)</script>', t, re.S)
-    if not m:
-        sys.exit('build: could not find cal-data')
-    ics, n = build_ics(json.loads(m.group(1).replace('<\\/', '</')))
+    ics, n = build_ics(cal_data(t))
     with open(os.path.join(out, 'calendar.ics'), 'w', encoding='utf-8', newline='') as f:
         f.write(ics)
-    if 'id="calsubscribe"' not in t:
+    if 'id="calsubscribe"' in t:
+        t, c = re.subn(r'<style id="calsubscribe">.*?</details></div>', lambda mm: SUB_BAR, t, count=1, flags=re.S)
+        if c != 1:
+            sys.exit('build: could not replace the calendar subscribe bar')
+    else:
         new, c = re.subn(r'(<h2>年度行事曆</h2><p class="calsub">.*?</p>)', lambda mm: mm.group(1) + SUB_BAR, t, count=1, flags=re.S)
         if c != 1:
             sys.exit('build: could not find calendar title (calsub)')

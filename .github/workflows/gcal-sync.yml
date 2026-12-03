@@ -1,0 +1,30 @@
+name: 同步到 Google 日曆
+# Writes the site calendar into the club's Google Calendar whenever the public site changes.
+# Setup: repository secret GOOGLE_SERVICE_ACCOUNT (service account JSON key) and
+# repository variable GCAL_ID (Google Calendar ID shared with that service account).
+on:
+  push:
+    branches: [main]
+    paths: [index.html, calendar.ics, tools/calendar_ics.py, tools/gcal_sync.py, .github/workflows/gcal-sync.yml]
+  workflow_dispatch:
+  schedule:
+    - cron: '17 20 * * *'   # 04:17 台北時間，每日補一次
+concurrency:
+  group: gcal-sync
+  cancel-in-progress: false
+permissions:
+  contents: read
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install --quiet google-auth==2.35.0 requests==2.32.3
+      - run: python3 tools/gcal_sync.py index.html
+        env:
+          GOOGLE_SERVICE_ACCOUNT: ${{ secrets.GOOGLE_SERVICE_ACCOUNT }}
+          GCAL_ID: ${{ vars.GCAL_ID }}
