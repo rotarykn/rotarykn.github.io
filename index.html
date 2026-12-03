@@ -276,7 +276,7 @@ box-shadow:inset 0 0 0 1px rgba(255,240,200,.35),0 1px 3px rgba(60,40,0,.25),0 8
 
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>高雄北區扶輪社</title><meta property="og:title" content="高雄北區扶輪社"><meta property="og:description" content="高雄北區扶輪社官方網站：例會、活動花絮、社友與歷屆大事紀。"><meta property="og:url" content="https://rotarykn.github.io/">
+<title>高雄北區扶輪社</title><!--pwa--><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#0a1a3f"><link rel="icon" type="image/png" sizes="32x32" href="/app/favicon-32.png"><link rel="apple-touch-icon" href="/app/apple-touch-icon.png"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="高雄北區扶輪社"><meta name="apple-mobile-web-app-status-bar-style" content="default"><meta name="application-name" content="高雄北區扶輪社"><!--/pwa--><meta property="og:title" content="高雄北區扶輪社"><meta property="og:description" content="高雄北區扶輪社官方網站：例會、活動花絮、社友與歷屆大事紀。"><meta property="og:url" content="https://rotarykn.github.io/">
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&amp;family=Noto+Serif+TC:wght@600;900&amp;display=swap" rel="stylesheet">
 <style>
 :root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
@@ -1570,4 +1570,40 @@ sel.onchange=draw;draw()})();</script>
 
 
 
+<!--pwa-->
+<style id="pwa-style">
+#pwa-tip{position:fixed;left:10px;right:10px;bottom:calc(10px + env(safe-area-inset-bottom,0px));z-index:9999;display:none;
+ background:#0a1a3f;color:#fff;border:2px solid #f2b83a;border-radius:14px;padding:12px 40px 12px 12px;
+ box-shadow:0 8px 28px rgba(0,0,0,.35);font:15px/1.5 -apple-system,BlinkMacSystemFont,"Noto Sans TC",sans-serif;max-width:520px;margin:0 auto}
+#pwa-tip.on{display:flex;gap:10px;align-items:center}
+#pwa-tip img{width:44px;height:44px;border-radius:10px;flex:none}
+#pwa-tip b{color:#f2b83a}
+#pwa-tip .pwa-x{position:absolute;top:4px;right:6px;background:none;border:0;color:#fff;font-size:22px;line-height:1;padding:6px;cursor:pointer}
+#pwa-tip .pwa-go{flex:none;background:#f2b83a;color:#0a1a3f;border:0;border-radius:999px;padding:8px 14px;font-weight:700;font-size:15px;cursor:pointer}
+#pwa-tip a{color:#f2b83a}
+</style>
+<div id="pwa-tip" role="dialog" aria-label="安裝 App"><img src="/app/icon-192.png" alt=""><div class="pwa-msg"></div><button class="pwa-x" aria-label="關閉">×</button></div>
+<script id="pwa-js">(function(){
+if('serviceWorker' in navigator)addEventListener('load',function(){navigator.serviceWorker.register('/sw.js').catch(function(){})});
+var ua=navigator.userAgent,KEY='pwaTipClosed';
+var standalone=matchMedia('(display-mode: standalone)').matches||navigator.standalone;
+var ios=/iPhone|iPad|iPod/.test(ua)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
+var android=/Android/.test(ua),inapp=/Line\/|FBAN|FBAV|Instagram|MicroMessenger/i.test(ua);
+if(standalone||!(ios||android))return;
+try{var t=+localStorage.getItem(KEY);if(t&&Date.now()-t<30*864e5)return}catch(e){}
+var tip=document.getElementById('pwa-tip'),msg=tip.querySelector('.pwa-msg'),deferred=null;
+var help=' <a href="/app/">怎麼安裝？</a>';
+function show(h){msg.innerHTML=h;tip.classList.add('on')}
+tip.querySelector('.pwa-x').onclick=function(){tip.classList.remove('on');try{localStorage.setItem(KEY,Date.now())}catch(e){}};
+if(inapp){setTimeout(function(){show('想把網站變成手機 App？請先點右上角「⋯」，選<b>用瀏覽器開啟</b>（iPhone 用 Safari）'+help)},4000);return}
+if(ios){setTimeout(function(){show('加到主畫面當 App：點下方<b>分享</b>按鈕 <span aria-hidden="true">⎙</span>，再點<b>「加入主畫面」</b>'+help)},4000);return}
+addEventListener('beforeinstallprompt',function(e){e.preventDefault();deferred=e;
+ show('把<b>高雄北區扶輪社</b>放到手機桌面，像 App 一樣開啟');
+ var b=document.createElement('button');b.className='pwa-go';b.textContent='安裝';
+ b.onclick=function(){tip.classList.remove('on');deferred.prompt();deferred.userChoice.then(function(){deferred=null})};
+ tip.insertBefore(b,tip.querySelector('.pwa-x'))});
+setTimeout(function(){if(!deferred&&!tip.classList.contains('on'))show('加到主畫面當 App：點右上角<b>「⋮」</b>，選<b>「安裝應用程式」</b>或<b>「加到主畫面」</b>'+help)},8000);
+addEventListener('appinstalled',function(){tip.classList.remove('on')});
+})();</script>
+<!--/pwa-->
 </body></html>
