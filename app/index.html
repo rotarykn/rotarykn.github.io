@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>安裝 App｜高雄北區扶輪社</title>
+<meta name="description" content="把高雄北區扶輪社網站加到手機主畫面，像 App 一樣使用。">
+<meta property="og:title" content="高雄北區扶輪社 App 安裝說明">
+<meta property="og:description" content="iPhone 與 Android 手機都可以把社網站加到主畫面，一點就開。">
+<meta property="og:image" content="https://rotarykn.github.io/app/icon-512.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="theme-color" content="#0a1a3f">
+<link rel="icon" type="image/png" sizes="32x32" href="/app/favicon-32.png">
+<link rel="apple-touch-icon" href="/app/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="高雄北區扶輪社">
+<style>
+:root{--hero:#0a1a3f;--gold:#f2b83a;--ink:#1b2233;--mute:#5b6478;--card:#fff;--bg:#f4f6fb;--line:#dde2ee}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 -apple-system,BlinkMacSystemFont,"Noto Sans TC",sans-serif}
+header{background:var(--hero);color:#fff;padding:24px 16px;text-align:center;border-bottom:3px solid var(--gold)}
+header img{width:84px;height:84px;border-radius:20px;box-shadow:0 4px 16px rgba(0,0,0,.35)}
+header h1{margin:10px 0 4px;font-size:24px}
+header p{margin:0;color:#c9d3ee}
+main{max-width:640px;margin:0 auto;padding:16px}
+section{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:0 0 16px}
+h2{margin:0 0 8px;font-size:20px;color:var(--hero)}
+ol{margin:0;padding-left:1.4em}
+li{margin:6px 0}
+b{color:#9a6a00}
+.note{color:var(--mute);font-size:15px}
+.btn{display:inline-block;background:var(--gold);color:var(--hero);font-weight:700;border:0;border-radius:999px;padding:10px 20px;font-size:17px;text-decoration:none;cursor:pointer}
+#android-btn{display:none;margin-top:8px}
+.back{text-align:center;margin:8px 0 24px}
+</style></head>
+<body>
+<header><img src="/app/icon-192.png" alt="高雄北區扶輪社 App 圖示"><h1>高雄北區扶輪社 App</h1><p>把社網站放到手機桌面，一點就開</p></header>
+<main>
+<section>
+<h2>iPhone（請用 Safari）</h2>
+<ol>
+<li>用 <b>Safari</b> 打開 rotarykn.github.io</li>
+<li>點畫面下方中間的<b>分享</b>按鈕（方框加向上箭頭）</li>
+<li>往下滑，點<b>「加入主畫面」</b></li>
+<li>右上角點<b>「新增」</b>，桌面就會出現扶輪輪子圖示</li>
+</ol>
+<p class="note">如果是從 LINE 點開的網址，請先點右上角「⋯」→「用 Safari 開啟」，再照上面做。</p>
+</section>
+<section>
+<h2>Android（請用 Chrome）</h2>
+<ol>
+<li>用 <b>Chrome</b> 打開 rotarykn.github.io</li>
+<li>畫面下方如果出現<b>「安裝」</b>按鈕，直接點它就好</li>
+<li>沒看到的話：點右上角<b>「⋮」</b>，選<b>「安裝應用程式」</b>或<b>「加到主畫面」</b></li>
+<li>按<b>「安裝」</b>確認，桌面就會出現扶輪輪子圖示</li>
+</ol>
+<button class="btn" id="android-btn">在這支手機安裝</button>
+<p class="note">如果是從 LINE 點開的網址，請先點右上角「⋮」→「用預設瀏覽器開啟」，再照上面做。</p>
+</section>
+<section>
+<h2>常見問題</h2>
+<p><b>要付費或登入嗎？</b>不用，也不用到 App Store 或 Play 商店下載。</p>
+<p><b>內容會自動更新嗎？</b>會。每次打開都是網站最新的內容。</p>
+<p><b>不要了怎麼刪？</b>跟一般 App 一樣，在桌面長按圖示刪除即可。</p>
+</section>
+<p class="back"><a class="btn" href="/">回到網站首頁</a></p>
+</main>
+<script>
+if('serviceWorker' in navigator)navigator.serviceWorker.register('/sw.js').catch(function(){});
+addEventListener('beforeinstallprompt',function(e){e.preventDefault();var b=document.getElementById('android-btn');b.style.display='inline-block';
+b.onclick=function(){e.prompt();b.style.display='none'}});
+</script>
+</body></html>
