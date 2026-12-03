@@ -11,8 +11,12 @@ What it changes for the public copy:
 - points the "分享到 FB" button at a per-post page, p/<id>.html
 - lets https://rotarykn.github.io/#ev-<id> open that post directly
 - writes p/<id>.html with Facebook preview tags (title, text, photo)
+- writes calendar.ics (subscribe in Google Calendar) and adds a subscribe bar to the calendar
 """
 import html, json, os, re, shutil, sys
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from calendar_ics import add_calendar
 
 SITE = 'https://rotarykn.github.io'
 ARTIFACT = 'https://claude.ai/artifact/YADtXb155N8ELUqTMrMS5Y'
@@ -138,6 +142,7 @@ def main(src, out):
         shutil.rmtree(os.path.join(out, d), ignore_errors=True)
     shutil.copytree(os.path.join(src, 'data'), os.path.join(out, 'data'))
     shutil.copytree(os.path.join(src, 'img'), os.path.join(out, 'img'))
+    t = add_calendar(t, out)
     open(os.path.join(out, 'index.html'), 'w', encoding='utf-8').write(t)
     open(os.path.join(out, '.nojekyll'), 'w').close()
     # A post added after the last sync has no p/<id>.html yet; send it to the post anyway.

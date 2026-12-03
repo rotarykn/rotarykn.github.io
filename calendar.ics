@@ -1,0 +1,1274 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//rotarykn.github.io//calendar//ZH-TW
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:高雄北區扶輪社行事曆
+X-WR-TIMEZONE:Asia/Taipei
+X-WR-CALDESC:高雄北區社第51屆(2026-27年度)預定行事曆
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Asia/Taipei
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0800
+TZOFFSETTO:+0800
+TZNAME:CST
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:dc26c6f872d992c055ca@rotarykn.github.io
+DTSTAMP:20261203T055305Z
+DTSTART;VALUE=DATE:20260329
+DTEND;VALUE=DATE:20260330
+TRANSP:TRANSPARENT
+SUMMARY:地區扶輪基金會.獎助金研討會 DRFS.GMS
+DESCRIPTION:分類：地區活動\n地區扶輪基金會.獎助金研討會
+  DRFS.GMS\n網站行事曆：https://rotarykn.github.io/#cal
+CATEGORIES:地區活動
+LOCATION:高雄翰品酒店
+URL:https://rotarykn.github.io/#cal
+END:VEVENT
+BEGIN:VEVENT
+UID:35c357e2ed7b8f8e53af@rotarykn.github.io
+DTSTAMP:20261203T055305Z
+DTSTART;VALUE=DATE:20260408
+DTEND;VALUE=DATE:20260409
+TRANSP:TRANSPARENT
+SUMMARY:51屆第一次籌備會議
+DESCRIPTION:分類：理事會議\n51屆第一次籌備會議\n網站行事
+ 曆：https://rotarykn.github.io/#cal
+CATEGORIES:理事會議
+LOCATION:頂鮮台南擔仔麵 自強店
+URL:https://rotarykn.github.io/#cal
+END:VEVENT
+BEGIN:VEVENT
+UID:756d2cc8958fab96bf0d@rotarykn.github.io
+DTSTAMP:20261203T055305Z
+DTSTART;VALUE=DATE:20260412
+DTEND;VALUE=DATE:20260413
+TRANSP:TRANSPARENT
+SUMMARY:2025-26年度第28屆地區年會
+DESCRIPTION:分類：地區活動\n2025-26年度第28屆地區年會\n網
+ 站行事曆：https://rotarykn.github.io/#cal
+CATEGORIES:地區活動
+LOCATION:漢來巨蛋會館
+URL:https://rotarykn.github.io/#cal
+END:VEVENT
+BEGIN:VEVENT
+UID:3ff7afc2286b40935bbc@rotarykn.github.io
+DTSTAMP:20261203T055305Z
+DTSTART;VALUE=DATE:20260425
+DTEND;VALUE=DATE:20260427
+TRANSP:TRANSPARENT
+SUMMARY:社長當選人暨寶眷研習會 PETS
+DESCRIPTION:分類：地區活動\n社長當選人暨寶眷研習會 PETS\n
+ 網站行事曆：https://rotarykn.github.io/#cal
+CATEGORIES:地區活動
+LOCATION:墾丁H會館
+URL:https://rotarykn.github.io/#cal
+END:VEVENT
+BEGIN:VEVENT
+UID:e2c7f0435de104ffa9c8@rotarykn.github.io
+DTSTAMP:20261203T055305Z
+DTSTART;VALUE=DATE:20260429
+DTEND;VALUE=DATE:20260430
+TRANSP:TRANSPARENT
+SUMMARY:51屆第二次籌備會議
+DESCRIPTION:分類：理事會議\n51屆第二次籌備會議\n網站行事
+ 曆：https://rotarykn.github.io/#cal
+CATEGORIES:理事會議
+LOCATION:高雄翰品酒店
+URL:https://rotarykn.github.io/#cal
+END:VEVENT
+BEGIN:VEVENT
+UID:bedb62850ba7aecfd26e@rotarykn.github.io
+DTSTAMP:20261203T055305Z
+DTSTART;VALUE=DATE:20260516
+DTEND;VALUE=DATE:20260517
+TRANSP:TRANSPARENT
+SUMMARY:社領導人學習研習會CLLS
+DESCRIPTION:分類：地區活動\n社領導人學習研習會CLLS\n網站
+ 行事曆：https://rotarykn.github.io/#cal
+CATEGORIES:地區活動
+LOCATION:第一科大
+URL:https://rotarykn.github.io/#cal
+END:VEVENT
+BEGIN:VEVENT
+UID:72bd92f03d18b2d5cd9a@rotarykn.github.io
+DTSTAMP:20261203T055305Z
+DTSTART;VALUE=DATE:20260607
+DTEND;VALUE=DATE:20260608
+TRANSP:TRANSPARENT
+SUMMARY:上午-地區社員研討會 DMS
+DESCRIPTION:分類：地區活動\n上午-地區社員研討會 DMS\n下午
+ -地區公共形象研討會 DPIS\n網站行事曆：https://rotarykn.gith
+ ub.io/#cal
+CATEGORIES:地區活動
+LOCATION:高雄翰品酒店
+URL:https://rotarykn.github.io/#cal
+END:VEVENT
+BEGIN:VEVENT
+UID:be3f57a2983af4d83b63@rotarykn.github.io
+DTSTAMP:20261203T055305Z
+DTSTART;VALUE=DATE:20260613
+DTEND;VALUE=DATE:20260618
+TRANSP:TRANSPARENT
+SUMMARY:2026台北國際扶輪世界年會
+DESCRIPTION:分類：地區活動\n2026台北國際扶輪世界年會\n網
+ 站行事曆：https://rotarykn.github.io/#cal
+CATEGORIES:地區活動
+LOCATION:台北大巨蛋
+URL:https://rotarykn.github.io/#cal
+END:VEVENT
+BEGIN:VEVENT
+UID:7bad71c782821959712e@rotarykn.github.io
+DTSTAMP:20261203T055305Z
+DTSTART;VALUE=DATE:20260621
+DTEND;VALUE=DATE:20260622
+TRANSP:TRANSPARENT
+SUMMARY:歡迎姐妹社晚會
+DESCRIPTION:分類：姐妹社交流\n歡迎姐妹社晚會\n網站行事
+ 曆：https://rotarykn.github.io/#cal
+CATEGORIES:姐妹社交流
+LOCATION:晶綺盛宴1樓珊瑚廳
+URL:https://rotarykn.github.io/#cal
+END:VEVENT
+BEGIN:VEVENT
+UID:20c8f4c2162690e5551d@rotarykn.github.io
+DTSTAMP:20261203T055305Z
+DTSTART;VALUE=DATE:20260622
+DTEND;VALUE=DATE:20260623
+TRANSP:TRANSPARENT
+SUMMARY:授證50週年紀念暨新舊任社長交接典禮
+DESCRIPTION:分類：社內活動\n授證50週年紀念暨新舊任社長
+ 交接典禮\n網站行事曆：https://rotarykn.github.io/#cal
+CATEGORIES:社內活動
+LOCATION:漢來金龍廳
+URL:https://rotarykn.github.io/#cal
+END:VEVENT
+BEGIN:VEVENT
+UID:a08b94f3a84118753ad9@rotarykn.github.io
+DTSTAMP:20261203T055305Z
+DTSTART;TZID=Asia/Taipei:20260701T183000
+DTEND;TZID=Asia/Taipei:20260701T203000
+SUMMARY:2026-27年度第一次社長秘書聯席會議暨團隊就職典禮
+DESCRIPTION:分類：地區活動\n2026-27年度第一次社長秘書聯席
+ 會議暨團隊就職典禮\n網站行事曆：https://rotarykn.github.io/
+ #cal
+CATEGORIES:地區活動
+LOCATION:漢來巨蛋會館
+URL:https://rotarykn.github.io/#cal
+END:VEVENT
+BEGIN:VEVENT
+UID:fdac6c0f4f82c4d95a3e@rotarykn.github.io
+DTSTAMP:20261203T055305Z
+DTSTART;TZID=Asia/Taipei:20260708T183000
+DTEND;TZID=Asia/Taipei:20260708T203000
+SUMMARY:第51屆社長Spark及服務團隊就職典禮
+DESCRIPTION:分類：社內活動\n例會次數：第2328次\n第51屆社
+ 長Spark及服務團隊就職典禮\n+五大主委度工作計劃報告\n
+ 網站行事曆：https://rotarykn.github.io/#cal
+CATEGORIES:社內活動
+LOCATION:漢神巨蛋金冠廳
+URL:https://rotarykn.github.io/#cal
+END:VEVENT
+BEGIN:VEVENT
+UID:f9436c213859a07d2e8d@rotarykn.github.io
+DTSTAMP:20261203T055305Z
+DTSTART;TZID=Asia/Taipei:20260715T183000
+DTEND;TZID=Asia/Taipei:20260715T203000
+SUMMARY:7月份理事會＋專題演講
+DESCRIPTION:分類：專題演講\n例會次數：第2329次\n節目：7月
+ 份理事會＋專題演講\n主講人：輔仁大學營養科學系 吳
+ 文勉 助理教授（台北西門扶輪社 社友Pingu）\n議題：食
+ 在好健康－素給你肌力和免疫力的飲食觀\n網站行事曆：
+ https://rotarykn.github.io/#cal
+CATEGORIES:專題演講
+LOCATION:高雄漢來金冠廳
+URL:https://rotarykn.github.io/#cal
+END:VEVENT
+BEGIN:VEVENT
+UID:7c7fd20a50f629ff25f7@rotarykn.github.io
+DTSTAMP:20261203T055305Z
+DTSTART;TZID=Asia/Taipei:20260722T183000
+DTEND;TZID=Asia/Taipei:20260722T203000
+SUMMARY:專題演講
+DESCRIPTION:分類：專題演講\n例會次數：第2330次\n節目：專
+ 題演講\n邀請人：James\n主講人：蕙林診所｜疼痛管理中
+ 心 麻醉專科醫師 邱柏鈞院長（高雄中山扶輪社 Ethan）\n
+ 議題：別讓疼痛帶走你的健康－重啟身體的修護力！\n院
+ 長簡介：https://share.google/jzFJe5zhGExQaH6JJ\n網站行事曆：http
+ s://rotarykn.github.io/#cal
+CATEGORIES:專題演講
+LOCATION:高雄漢來金冠廳
+URL:https://rotarykn.github.io/#cal
+END:VEVENT
+BEGIN:VEVENT
+UID:e777987593619e5a0773@rotarykn.github.io
+DTSTAMP:20261203T055305Z
+DTSTART;TZID=Asia/Taipei:20260729T183000
+DTEND;TZID=Asia/Taipei:20260729T203000
+SUMMARY:專題演講
+DESCRIPTION:分類：專題演講\n例會次數：第2331次\n節目：專
+ 題演講\n邀請人：Ethan\n主講人：台灣積體電路製造(股)公
+ 司 謝欣宏 經理\n議題：半導體工廠自動化與排程\n網站
+ 行事曆：https://rotarykn.github.io/#cal
+CATEGORIES:專題演講
+LOCATION:高雄漢來金冠廳
+URL:https://rotarykn.github.io/#cal
+END:VEVENT
+BEGIN:VEVENT
+UID:abdbfc0bd4bc3bb19840@rotarykn.github.io
+DTSTAMP:20261203T055305Z
+DTSTART;TZID=Asia/Taipei:20260731T183000
+DTEND;TZID=Asia/Taipei:20260731T203000
+SUMMARY:社秘組懇談會
+DESCRIPTION:分類：懇談會\n社秘組懇談會18:30\n網站行事曆：
+ https://rotarykn.github.io/#cal
+CATEGORIES:懇談會
+LOCATION:鄧師傅美術館店
+URL:https://rotarykn.github.io/#cal
+END:VEVENT
+BEGIN:VEVENT
+UID:1c0d1e6eca0337813914@rotarykn.github.io
+DTSTAMP:20261203T055305Z
+DTSTART;TZID=Asia/Taipei:20260805T183000
+DTEND;TZID=Asia/Taipei:20260805T203000
+SUMMARY:8月份理事會＋專題演講
+DESCRIPTION:分類：專題演講\n例會次數：第2332次\n節目：8月
+ 份理事會＋專題演講\n邀請人：Ethan\n主講人：104資訊科
+ 技(股)有限公司 企業學習處 陳善能 處長\n議題：當AI轉
+ 型撞上職場霸凌\n網站行事曆：https://rotarykn.github.io/#cal
+CATEGORIES:專題演講
+LOCATION:高雄漢來金冠廳
+URL:https://rotarykn.github.io/#cal
+END:VEVENT
+BEGIN:VEVENT
+UID:734e53ac3c3a7f900d66@rotarykn.github.io
+DTSTAMP:20261203T055305Z
+DTSTART;TZID=Asia/Taipei:20260812T183000
+DTEND;TZID=Asia/Taipei:20260812T203000
+SUMMARY:專題演講
+DESCRIPTION:分類：專題演講\n例會次數：第2333次\n節目：專
+ 題演講\n邀請人：PP Andy\n主講人：德國食品營養專家／國
+ 際註冊營養師 林凱建 博士\n議題：不老的秘訣\n網站行
+ 事曆：https://rotarykn.github.io/#cal
+CATEGORIES:專題演講
+LOCATION:高雄漢來金冠廳
+URL:https://rotarykn.github.io/#cal
+END:VEVENT
+BEGIN:VEVENT
+UID:649ff04dddee3ce0a56b@rotarykn.github.io
+DTSTAMP:20261203T055305Z
+DTSTART;TZID=Asia/Taipei:20260819T183000
+DTEND;TZID=Asia/Taipei:20260819T203000
+SUMMARY:專題演講
+DESCRIPTION:分類：專題演講\n例會次數：第2334次\n節目：專
+ 題演講\n邀請人：Ethan\n主講人：巨匠電腦股份有限公司 
+ 莊佩靜 資深講師\n議題：AI 鈔能力－讓效率變現、再創
+ 造新商機\n網站行事曆：https://rotarykn.github.io/#cal
+CATEGORIES:專題演講
+LOCATION:高雄漢來金冠廳
+URL:https://rotarykn.github.io/#cal
+END:VEVENT
+BEGIN:VEVENT
+UID:0be0c544ffb36bd7ca63@rotarykn.github.io
+DTSTAMP:20261203T055305Z
+DTSTART;TZID=Asia/Taipei:20260826T183000
+DTEND;TZID=Asia/Taipei:20260826T203000
+SUMMARY:專題演講
+DESCRIPTION:分類：專題演講\n例會次數：第2335次\n節目：專
+ 題演講\n邀請人：PP Simon\n主講人：科見美語 侯光宇 KJ Eri
+ c 副總經理\n議題：日本酒的美好\n網站行事曆：https://rot
+ arykn.github.io/#cal
+CATEGORIES:專題演講
+LOCATION:高雄漢來金冠廳
+URL:https://rotarykn.github.io/#cal
+END:VEVENT
+BEGIN:VEVENT
+UID:d6ea1f9410a4af1c0625@rotarykn.github.io
+DTSTAMP:20261203T055305Z
+DTSTART;TZID=Asia/Taipei:20260902T183000
+DTEND;TZID=Asia/Taipei:20260902T203000
+SUMMARY:9月份理事會＋專題演講
+DESCRIPTION:分類：專題演講\n例會次數：第2336次\n節目：9月
+ 份理事會＋專題演講\n主講人：高雄市管樂團 林銅毅 團
+ 長\n議題：文化ESG－用藝文跨界，放大企業的社會品牌影
+ 響力\n網站行事曆：https://rotarykn.github.io/#cal
+CATEGORIES:專題演講
+LOCATION:高雄漢來金冠廳
+URL:https://rotarykn.github.io/#cal
+END:VEVENT
+BEGIN:VEVENT
+UID:807c6a12295f1f672804@rotarykn.github.io
+DTSTAMP:20261203T055305Z
+DTSTART;TZID=Asia/Taipei:20260909T183000
+DTEND;TZID=Asia/Taipei:20260909T203000
+SUMMARY:總監公訪訪問
+DESCRIPTION:分類：地區活動\n例會次數：第2337次\n總監公訪
+ 訪問\n網站行事曆：https://rotarykn.github.io/#cal
+CATEGORIES:地區活動
+LOCATION:漢來金冠廳
+URL:https://rotarykn.github.io/#cal
+END:VEVENT
+BEGIN:VEVENT
+UID:156c61c2f5a3178cc7d7@rotarykn.github.io
+DTSTAMP:20261203T055305Z
+DTSTART;TZID=Asia/Taipei:20260916T183000
+DTEND;TZID=Asia/Taipei:20260916T203000
+SUMMARY:專題演講
+DESCRIPTION:分類：專題演講\n節目：專題演講\n邀請人：PDS C
+ hef\n主講人：高雄市政府警察局少年警察隊 陳仁正 隊長\
+ n議題：電子煙及毒品危害／詐欺手法解析－假投資、假
+ 投票盜帳號、假檢警\n網站行事曆：https://rotarykn.github.io/
+ #cal
+CATEGORIES:專題演講
+LOCATION:高雄漢來金冠廳
+URL:https://rotarykn.github.io/#cal
+END:VEVENT
+BEGIN:VEVENT
+UID:964e59cdf1f85ae4f001@rotarykn.github.io
+DTSTAMP:20261203T055305Z
+DTSTART;TZID=Asia/Taipei:20260923T100000
+DTEND;TZID=Asia/Taipei:20260923T120000
+SUMMARY:伊甸基金會捐贈儀式-鳳山早療中心
+DESCRIPTION:分類：社區服務\n10:00伊甸基金會捐贈儀式-鳳山
+ 早療中心\n中秋節眷屬聯歡晚會-寒軒四維店6樓庭園廳\n
+ 網站行事曆：https://rotarykn.github.io/#cal
+CATEGORIES:社區服務
+URL:https://rotarykn.github.io/#cal
+END:VEVENT
+BEGIN:VEVENT
+UID:d0404b8fda0aa3611fc8@rotarykn.github.io
+DTSTAMP:20261203T055305Z
+DTSTART;VALUE=DATE:20260930
+DTEND;VALUE=DATE:20261001
+TRANSP:TRANSPARENT
+SUMMARY:適逢第五週例會，另舉辦「職業組懇談會」
+DESCRIPTION:分類：懇談會\n適逢第五週例會，另舉辦「職業
+ 組懇談會」\n網站行事曆：https://rotarykn.github.io/#cal
+CATEGORIES:懇談會
+LOCATION:古家海鮮餐廳(左營區)
+URL:https://rotarykn.github.io/#cal
+END:VEVENT
+BEGIN:VEVENT
+UID:4ee87e43c4d7971e2a2b@rotarykn.github.io
+DTSTAMP:20261203T055305Z
+DTSTART;TZID=Asia/Taipei:20261007T183000
+DTEND;TZID=Asia/Taipei:20261007T203000
+SUMMARY:高雄朝陽社主辦專題演講暨第四分區聯合例會
+DESCRIPTION:分類：聯合例會\n高雄朝陽社主辦專題演講暨第
+ 四分區聯合例會\n時間：2026年10月7日(三)18:30鳴鐘開會\n
+ 地點：漢來飯店金鳳廳\n主講人： 鋒裕匯理投信全權委
+ 託部主管兼基金經理人 劉佳雨\n講  題：【2027全球總經
+ 大趨勢與定錨策略]。\n餐 費~每桌$10\,000元/12人(含酒水)\n
+ 網站行事曆：https://rotarykn.github.io/#cal
+CATEGORIES:聯合例會
+LOCATION:漢來金鳳廳
+URL:https://rotarykn.github.io/#cal
+END:VEVENT
+BEGIN:VEVENT
+UID:8c1c9e45b9d942f33490@rotarykn.github.io
+DTSTAMP:20261203T055305Z
+DTSTART;TZID=Asia/Taipei:20261014T183000
+DTEND;TZID=Asia/Taipei:20261014T203000
+SUMMARY:10月份理事會＋專題演講
+DESCRIPTION:分類：專題演講\n節目：10月份理事會＋專題演
+ 講\n邀請人：Ethan\n主講人：HI~Q中華海洋生技 高宗信 Akita
+  董事長特助\n議題：一步一腳印實踐企業ESG～從養殖到
+ 生技公司轉型成為社會企業的HI~Q\n網站行事曆：https://rot
+ arykn.github.io/#cal
+CATEGORIES:專題演講
+LOCATION:高雄漢來金冠廳
+URL:https://rotarykn.github.io/#cal
+END:VEVENT
+BEGIN:VEVENT
+UID:866f9237ea03c5ede918@rotarykn.github.io
+DTSTAMP:20261203T055305Z
+DTSTART;VALUE=DATE:20261015
+DTEND;VALUE=DATE:20261020
+TRANSP:TRANSPARENT
+SUMMARY:秋季旅遊-日本四國
+DESCRIPTION:分類：眷屬聯誼\n秋季旅遊-日本四國\n網站行事
+ 曆：https://rotarykn.github.io/#cal
+CATEGORIES:眷屬聯誼
+URL:https://rotarykn.github.io/#cal
+END:VEVENT
+BEGIN:VEVENT
+UID:de7807af81cc8197056c@rotarykn.github.io
+DTSTAMP:20261203T055305Z
+DTSTART;TZID=Asia/Taipei:20261021T162000
+DTEND;TZID=Asia/Taipei:20261021T182000
+SUMMARY:社區服務捐贈儀式-創世基金會鳳山分院
+DESCRIPTION:分類：社區服務\n16:20社區服務捐贈儀式-創世基
+ 金會鳳山分院\n17:00社區服務捐贈儀式-建軍慈善會\n網站
+ 行事曆：https://rotarykn.github.io/#cal
+CATEGORIES:社區服務
+URL:https://rotarykn.github.io/#cal
+END:VEVENT
+BEGIN:VEVENT
+UID:78b87701bdfc579d09a3@rotarykn.github.io
+DTSTAMP:20261203T055305Z
+DTSTART;TZID=Asia/Taipei:20261021T183000
+DTEND;TZID=Asia/Taipei:20261021T203000
+SUMMARY:社區服務捐贈儀式（創世、建軍）＋專題演講
+DESCRIPTION:分類：社區服務\n節目：社區服務捐贈儀式（創
+ 世、建軍）＋專題演講\n邀請人：社友Sam\n主講人：尚縕
+ 醫院 宋天洲 院長\n議題：活得久，更要活得好：從長壽
+ 科學到健康壽命的新醫療\n網站行事曆：https://rotarykn.gith
+ ub.io/#cal
+CATEGORIES:社區服務
+LOCATION:高雄漢來金冠廳
+URL:https://rotarykn.github.io/#cal
+END:VEVENT
+BEGIN:VEVENT
+UID:d69d9ff9f9a20f649a35@rotarykn.github.io
+DTSTAMP:20261203T055305Z
+DTSTART;TZID=Asia/Taipei:20261028T150000
+DTEND;TZID=Asia/Taipei:20261028T170000
+SUMMARY:社區服務捐贈儀式-高雄特殊教育學校
+DESCRIPTION:分類：社區服務\n15:00社區服務捐贈儀式-高雄特
+ 殊教育學校\n16:00社區服務捐贈儀式-佳美之地關懷協會\n
+ 網站行事曆：https://rotarykn.github.io/#cal
+CATEGORIES:社區服務
+URL:https://rotarykn.github.io/#cal
+END:VEVENT
+BEGIN:VEVENT
+UID:652d25697ae8e7f34ebe@rotarykn.github.io
+DTSTAMP:20261203T055305Z
+DTSTART;TZID=Asia/Taipei:20261028T183000
+DTEND;TZID=Asia/Taipei:20261028T203000
+SUMMARY:社區服務捐贈儀式（特教、佳美）＋專題演講
+DESCRIPTION:分類：社區服務\n節目：社區服務捐贈儀式（特
+ 教、佳美）＋專題演講\n邀請人：社友Ethan\n主講人：幼
+ 兒園老師 林欣妤 Teresasa\n議題：孩子，帶給我無限力量\n
+ 網站行事曆：https://rotarykn.github.io/#cal
+CATEGORIES:社區服務
+LOCATION:高雄漢來金冠廳
+URL:https://rotarykn.github.io/#cal
+END:VEVENT
+BEGIN:VEVENT
+UID:1081e7c8156f5a5424df@rotarykn.github.io
+DTSTAMP:20261203T055305Z
+DTSTART;VALUE=DATE:20261104
+DTEND;VALUE=DATE:20261105
+TRANSP:TRANSPARENT
+SUMMARY:本日休會延至11/6舉行
+DESCRIPTION:分類：休會\n本日休會延至11/6舉行\n網站行事曆
+ ：https://rotarykn.github.io/#cal
+CATEGORIES:休會
+LOCATION:高雄漢來金冠廳
+URL:https://rotarykn.github.io/#cal
+END:VEVENT
+BEGIN:VEVENT
+UID:f2e9ae78f63d289f9f11@rotarykn.github.io
+DTSTAMP:20261203T055305Z
+DTSTART;TZID=Asia/Taipei:20261106T183000
+DTEND;TZID=Asia/Taipei:20261106T203000
+SUMMARY:中北社第1600次聯合例會暨第四分區專題演講
+DESCRIPTION:分類：聯合例會\n例會次數：第2344次\n中北社第1
+ 600次聯合例會暨第四分區專題演講\n主講人：衛武營國家
+ 藝術文化中心藝術總監 簡文彬\n議題：從萊茵河到愛河
+ —談藝術管理與生命樂章\n餐費：每桌$8\,000元（10人含酒
+ 水）\n網站行事曆：https://rotarykn.github.io/#cal
+CATEGORIES:聯合例會
+LOCATION:福華飯店M3樓福華廳
+URL:https://rotarykn.github.io/#cal
+END:VEVENT
+BEGIN:VEVENT
+UID:732cd73dc7963d5e04d2@rotarykn.github.io
+DTSTAMP:20261203T055305Z
+DTSTART;TZID=Asia/Taipei:20261111T173000
+DTEND;TZID=Asia/Taipei:20261111T193000
+SUMMARY:11月份理事會
+DESCRIPTION:分類：理事會議\n11月份理事會\n網站行事曆：htt
+ ps://rotarykn.github.io/#cal
+CATEGORIES:理事會議
+LOCATION:高雄漢來金冠廳
+URL:https://rotarykn.github.io/#cal
+END:VEVENT
+BEGIN:VEVENT
+UID:4d15230b2dce0fa47846@rotarykn.github.io
+DTSTAMP:20261203T055305Z
+DTSTART;TZID=Asia/Taipei:20261111T183000
+DTEND;TZID=Asia/Taipei:20261111T203000
+SUMMARY:專題演講
+DESCRIPTION:分類：專題演講\n例會次數：第2345次\n節目：專
+ 題演講\n邀請人：S.James\n主講人：陽明醫美整形外科診所
+  王陳玄 院長\n議題：以政治人物為例，探討提升臉部吸
+ 引力及好感度的\n網站行事曆：https://rotarykn.github.io/#cal
+CATEGORIES:專題演講
+LOCATION:高雄漢來金冠廳
+URL:https://rotarykn.github.io/#cal
+END:VEVENT
+BEGIN:VEVENT
+UID:aa7cf49ce9cf9f495ed3@rotarykn.github.io
+DTSTAMP:20261203T055305Z
+DTSTART;TZID=Asia/Taipei:20261118T080000
+DTEND;TZID=Asia/Taipei:20261118T100000
+SUMMARY:職業參訪-飛夢林青年咖啡廳
+DESCRIPTION:分類：職業參訪\n職業參訪-飛夢林青年咖啡廳\n
+ 網站行事曆：https://rotarykn.github.io/#cal
+CATEGORIES:職業參訪
+LOCATION:飛夢林青年咖啡廳
+URL:https://rotarykn.github.io/#cal
+END:VEVENT
+BEGIN:VEVENT
+UID:7b8cf60a24addcc08df8@rotarykn.github.io
+DTSTAMP:20261203T055305Z
+DTSTART;TZID=Asia/Taipei:20261118T183000
+DTEND;TZID=Asia/Taipei:20261118T203000
+SUMMARY:例會時間
+DESCRIPTION:分類：社內活動\n例會次數：第2346次\n例會時間\
+ n網站行事曆：https://rotarykn.github.io/#cal
+CATEGORIES:社內活動
+LOCATION:來來海鮮餐廳九如店
+URL:https://rotarykn.github.io/#cal
+END:VEVENT
+BEGIN:VEVENT
+UID:6b42dc72069d37dc29da@rotarykn.github.io
+DTSTAMP:20261203T055305Z
+DTSTART;TZID=Asia/Taipei:20261125T100000
+DTEND;TZID=Asia/Taipei:20261125T120000
+SUMMARY:認養扶輪之子捐贈儀式
+DESCRIPTION:分類：社區服務\n認養扶輪之子捐贈儀式\n網站
+ 行事曆：https://rotarykn.github.io/#cal
+CATEGORIES:社區服務
+LOCATION:屏東公館國小
+URL:https://rotarykn.github.io/#cal
+END:VEVENT
+BEGIN:VEVENT
+UID:6c4f730e4964adfd967b@rotarykn.github.io
+DTSTAMP:20261203T055305Z
+DTSTART;TZID=Asia/Taipei:20261125T183000
+DTEND;TZID=Asia/Taipei:20261125T203000
+SUMMARY:四代同堂聯合例會(北區、中區、中北、富立)
+DESCRIPTION:分類：聯合例會\n例會次數：第2347次\n四代同堂
+ 聯合例會(北區、中區、中北、富立)\n餐費：每桌$8\,500元
+ \n網站行事曆：https://rotarykn.github.io/#cal
+CATEGORIES:聯合例會
+LOCATION:漢來飯店金鳳廳
+URL:https://rotarykn.github.io/#cal
+END:VEVENT
+BEGIN:VEVENT
+UID:e798c80757c7e4fbd7a7@rotarykn.github.io
+DTSTAMP:20261203T055305Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+TRANSP:TRANSPARENT
+SUMMARY:休會：延至12/4聯合例會
+DESCRIPTION:分類：休會\n延至12/4聯合例會\n網站行事曆：http
+ s://rotarykn.github.io/#cal
+CATEGORIES:休會
+URL:https://rotarykn.github.io/#cal
+END:VEVENT
+BEGIN:VEVENT
+UID:f696f2776293ef631c84@rotarykn.github.io
+DTSTAMP:20261203T055305Z
+DTSTART;TZID=Asia/Taipei:20261204T183000
+DTEND;TZID=Asia/Taipei:20261204T203000
+SUMMARY:博愛社第九屆社慶聯合例會
+DESCRIPTION:分類：聯合例會\n例會次數：第2348次\n博愛社第
+ 九屆社慶聯合例會\n餐費：每桌$10\,000元（10人含酒水）\n
+ 網站行事曆：https://rotarykn.github.io/#cal
+CATEGORIES:聯合例會
+LOCATION:高雄林皇宮2樓柏悅廳
+URL:https://rotarykn.github.io/#cal
+END:VEVENT
+BEGIN:VEVENT
+UID:91ff80cba1138b1db9bb@rotarykn.github.io
+DTSTAMP:20261203T055305Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261207
+TRANSP:TRANSPARENT
+SUMMARY:與西門社親睦旅遊(台南)
+DESCRIPTION:分類：姐妹社交流\n與西門社親睦旅遊(台南)\n12/
+ 5(週六)07:50文化中心、08:05科工館(南館)集合出發->09:10台
+ 南高鐵站熱情迎賓->09:45十鼓仁糖文創園區(11:00觀賞十鼓
+ 擊樂團表演)->12:30午餐-廚房有雞(仁德店)->13:50奇美博物
+ 館->16:20出發前往桂田酒店->17:00Check in->18:30兩社聯歡晚會
+ (桂田酒店雪梨廳)\n12/6(日)07:30飯店早餐->09:30飯店出發->10
+ :00台南美術館->11:30午餐-阿美飯店->13:30兩社交接儀式->15:
+ 00台南高鐵站送行及返回高雄\n網站行事曆：https://rotarykn
+ .github.io/#cal
+CATEGORIES:姐妹社交流
+LOCATION:台南桂田酒店
+URL:https://rotarykn.github.io/#cal
+END:VEVENT
+BEGIN:VEVENT
+UID:6dcf447665f2622702ab@rotarykn.github.io
+DTSTAMP:20261203T055305Z
+DTSTART;TZID=Asia/Taipei:20261209T173000
+DTEND;TZID=Asia/Taipei:20261209T193000
+SUMMARY:12月份理事會
+DESCRIPTION:分類：理事會議\n12月份理事會\n網站行事曆：htt
+ ps://rotarykn.github.io/#cal
+CATEGORIES:理事會議
+LOCATION:漢來金冠廳
+URL:https://rotarykn.github.io/#cal
+END:VEVENT
+BEGIN:VEVENT
+UID:c18e984f3e76327adb3b@rotarykn.github.io
+DTSTAMP:20261203T055305Z
+DTSTART;TZID=Asia/Taipei:20261209T183000
+DTEND;TZID=Asia/Taipei:20261209T203000
+SUMMARY:專題演講
+DESCRIPTION:分類：專題演講\n例會次數：第2349次\n節目：專
+ 題演講\n邀請人：Spark社長\n主講人：社友Ethan\n議題：AI A
+ gent 時代：重新打造工作團隊\n網站行事曆：https://rotarykn
+ .github.io/#cal
+CATEGORIES:專題演講
+LOCATION:高雄漢來金冠廳
+URL:https://rotarykn.github.io/#cal
+END:VEVENT
+BEGIN:VEVENT
+UID:38e3f0046c5a8db2d494@rotarykn.github.io
+DTSTAMP:20261203T055305Z
+DTSTART;TZID=Asia/Taipei:20261212T090000
+DTEND;TZID=Asia/Taipei:20261212T110000
+SUMMARY:扶輪家庭日 X 蓮池潭公益嘉年華
+DESCRIPTION:分類：地區活動\n扶輪家庭日 X 蓮池潭公益嘉年
+ 華\n網站行事曆：https://rotarykn.github.io/#cal
+CATEGORIES:地區活動
+LOCATION:左營蓮池潭
+URL:https://rotarykn.github.io/#cal
+END:VEVENT
+BEGIN:VEVENT
+UID:f114b4b467cce14fafb5@rotarykn.github.io
+DTSTAMP:20261203T055305Z
+DTSTART;TZID=Asia/Taipei:20261216T180000
+DTEND;TZID=Asia/Taipei:20261216T200000
+SUMMARY:年終眷屬聯歡晚會
+DESCRIPTION:分類：眷屬聯誼\n例會次數：第2350次\n年終眷屬
+ 聯歡晚會\nDressCode：復古風\n網站行事曆：https://rotarykn.gi
+ thub.io/#cal
+CATEGORIES:眷屬聯誼
+LOCATION:細酌牛飲餐酒館駁二店(鹽埕區大義街2-6號C11-2)
+URL:https://rotarykn.github.io/#cal
+END:VEVENT
+BEGIN:VEVENT
+UID:0bdbe4dafd054d1c6f4e@rotarykn.github.io
+DTSTAMP:20261203T055305Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+TRANSP:TRANSPARENT
+SUMMARY:行政管理組懇談會-PE Gary介紹第52屆團隊
+DESCRIPTION:分類：懇談會\n行政管理組懇談會-PE Gary介紹第52
+ 屆團隊\n網站行事曆：https://rotarykn.github.io/#cal
+CATEGORIES:懇談會
+LOCATION:洲際酒店3樓宴會廳(前鎮區新光路33號)
+URL:https://rotarykn.github.io/#cal
+END:VEVENT
+BEGIN:VEVENT
+UID:53078b73ddd3b3b9871f@rotarykn.github.io
+DTSTAMP:20261203T055305Z
+DTSTART;TZID=Asia/Taipei:20261227T063000
+DTEND;TZID=Asia/Taipei:20261227T083000
+SUMMARY:【2026扶輪盃｜為愛發聲公益路跑】
+DESCRIPTION:分類：地區活動\n【2026扶輪盃｜為愛發聲公益路
+ 跑】\n網站行事曆：https://rotarykn.github.io/#cal
+CATEGORIES:地區活動
+LOCATION:丸鐵運動訓練中心
+URL:https://rotarykn.github.io/#cal
+END:VEVENT
+BEGIN:VEVENT
+UID:ba1abdf6cb22c8f25da5@rotarykn.github.io
+DTSTAMP:20261203T055305Z
+DTSTART;TZID=Asia/Taipei:20261230T183000
+DTEND;TZID=Asia/Taipei:20261230T203000
+SUMMARY:社員大會-選舉第52屆理監事暨年終拍賣會
+DESCRIPTION:分類：社內活動\n例會次數：第2351次\n社員大會-
+ 選舉第52屆理監事暨年終拍賣會\n網站行事曆：https://rotar
+ ykn.github.io/#cal
+CATEGORIES:社內活動
+LOCATION:漢來金冠廳
+URL:https://rotarykn.github.io/#cal
+END:VEVENT
+BEGIN:VEVENT
+UID:61688a3056dd80f3de40@rotarykn.github.io
+DTSTAMP:20261203T055305Z
+DTSTART;TZID=Asia/Taipei:20270106T173000
+DTEND;TZID=Asia/Taipei:20270106T193000
+SUMMARY:1月份理事會
+DESCRIPTION:分類：理事會議\n1月份理事會\n網站行事曆：http
+ s://rotarykn.github.io/#cal
+CATEGORIES:理事會議
+LOCATION:外地例會(待公告)
+URL:https://rotarykn.github.io/#cal
+END:VEVENT
+BEGIN:VEVENT
+UID:080dae9fb1a18832b894@rotarykn.github.io
+DTSTAMP:20261203T055305Z
+DTSTART;TZID=Asia/Taipei:20270106T183000
+DTEND;TZID=Asia/Taipei:20270106T203000
+SUMMARY:專題演講
+DESCRIPTION:分類：專題演講\n例會次數：第2352次\n節目：專
+ 題演講\n邀請人：社長Spark\n主講人：P.P.Andy\n議題：(待公
+ 告)\n網站行事曆：https://rotarykn.github.io/#cal
+CATEGORIES:專題演講
+LOCATION:韻藏中餐廳
+URL:https://rotarykn.github.io/#cal
+END:VEVENT
+BEGIN:VEVENT
+UID:b2064ebc72f55ee14722@rotarykn.github.io
+DTSTAMP:20261203T055305Z
+DTSTART;TZID=Asia/Taipei:20270113T183000
+DTEND;TZID=Asia/Taipei:20270113T203000
+SUMMARY:專題演講
+DESCRIPTION:分類：專題演講\n例會次數：第2353次\n節目：專
+ 題演講\n邀請人：Spark社長\n主講人：孫雅燕 博士\n議題
+ ：從大學研究走向世界舞台：我與聯合國世界觀光組織
+ 的合作故事\n網站行事曆：https://rotarykn.github.io/#cal
+CATEGORIES:專題演講
+LOCATION:承億酒店BAR KAO泰式餐酒館(前鎮區林森四路 189 號 2
+ 7 樓)
+URL:https://rotarykn.github.io/#cal
+END:VEVENT
+BEGIN:VEVENT
+UID:5ccda3fbc2a554aab46b@rotarykn.github.io
+DTSTAMP:20261203T055305Z
+DTSTART;TZID=Asia/Taipei:20270120T163000
+DTEND;TZID=Asia/Taipei:20270120T183000
+SUMMARY:新社友Justin家庭訪問
+DESCRIPTION:分類：家庭訪問\n新社友Justin家庭訪問\n網站行
+ 事曆：https://rotarykn.github.io/#cal
+CATEGORIES:家庭訪問
+LOCATION:高雄市大寮區光華路
+URL:https://rotarykn.github.io/#cal
+END:VEVENT
+BEGIN:VEVENT
+UID:712efbce93e9d02305f4@rotarykn.github.io
+DTSTAMP:20261203T055305Z
+DTSTART;TZID=Asia/Taipei:20270120T183000
+DTEND;TZID=Asia/Taipei:20270120T203000
+SUMMARY:新社友Justin職業介紹
+DESCRIPTION:分類：職業介紹\n例會次數：第2354次\n新社友Just
+ in職業介紹\n網站行事曆：https://rotarykn.github.io/#cal
+CATEGORIES:職業介紹
+LOCATION:外地例會(待公告)
+URL:https://rotarykn.github.io/#cal
+END:VEVENT
+BEGIN:VEVENT
+UID:2a821f5f2562258653bb@rotarykn.github.io
+DTSTAMP:20261203T055305Z
+DTSTART;TZID=Asia/Taipei:20270127T163000
+DTEND;TZID=Asia/Taipei:20270127T183000
+SUMMARY:新社友Russell家庭訪問
+DESCRIPTION:分類：家庭訪問\n新社友Russell家庭訪問\n停車資
+ 訊：https://www.utaggo.com.tw/parking-lot-info/P2500672\n網站行事曆
+ ：https://rotarykn.github.io/#cal
+CATEGORIES:家庭訪問
+LOCATION:高雄市仁武區
+URL:https://rotarykn.github.io/#cal
+END:VEVENT
+BEGIN:VEVENT
+UID:22ce2ff0baef892656f4@rotarykn.github.io
+DTSTAMP:20261203T055305Z
+DTSTART;TZID=Asia/Taipei:20270127T183000
+DTEND;TZID=Asia/Taipei:20270127T203000
+SUMMARY:新社友Russell職業介紹
+DESCRIPTION:分類：職業介紹\n例會次數：第2355次\n節目：新
+ 社友Russell職業介紹\n主講人：新社友Russell\n網站行事曆
+ ：https://rotarykn.github.io/#cal
+CATEGORIES:職業介紹
+LOCATION:漢來海港城
+URL:https://rotarykn.github.io/#cal
+END:VEVENT
+BEGIN:VEVENT
+UID:6474e6c9d07beb1c3594@rotarykn.github.io
+DTSTAMP:20261203T055305Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+TRANSP:TRANSPARENT
+SUMMARY:例會
+DESCRIPTION:分類：例會時間\n例會時間\n網站行事曆：https://
+ rotarykn.github.io/#cal
+CATEGORIES:例會時間
+LOCATION:外地例會
+URL:https://rotarykn.github.io/#cal
+END:VEVENT
+BEGIN:VEVENT
+UID:e67996ab1c3399208f45@rotarykn.github.io
+DTSTAMP:20261203T055305Z
+DTSTART;TZID=Asia/Taipei:20270130T090000
+DTEND;TZID=Asia/Taipei:20270130T110000
+SUMMARY:扶輪111捐血活動
+DESCRIPTION:分類：社區服務\n扶輪111捐血活動\n網站行事曆
+ ：https://rotarykn.github.io/#cal
+CATEGORIES:社區服務
+LOCATION:前金捐血室
+URL:https://rotarykn.github.io/#cal
+END:VEVENT
+BEGIN:VEVENT
+UID:eec775fffae51eca5e19@rotarykn.github.io
+DTSTAMP:20261203T055305Z
+DTSTART;TZID=Asia/Taipei:20270130T183000
+DTEND;TZID=Asia/Taipei:20270130T203000
+SUMMARY:社區服務組懇談會
+DESCRIPTION:分類：懇談會\n節目：社區服務組懇談會\n邀請
+ 人：社區服務主委Hermann\n東道主:P.P. Simon	P.P.Andy	P.P.Free	P.
+ P.Clean	P.P.Albert	Nakayo	P.P.Archi	P.P.Steven	I.P.P.Brandon	Art	P.P.Accou
+ nt	Sam	Lawton	Henry	Jeffrey	P.D.S.Chef	Hermann	Polo	Kevin	Jackie	Russell\n
+ 網站行事曆：https://rotarykn.github.io/#cal
+CATEGORIES:懇談會
+LOCATION:海大王澎湖海鮮餐廳(前金區自強二路17號)
+URL:https://rotarykn.github.io/#cal
+END:VEVENT
+BEGIN:VEVENT
+UID:e15b5305d7cfffa184e0@rotarykn.github.io
+DTSTAMP:20261203T055305Z
+DTSTART;TZID=Asia/Taipei:20270203T173000
+DTEND;TZID=Asia/Taipei:20270203T193000
+SUMMARY:2月份理事會
+DESCRIPTION:分類：理事會議\n2月份理事會\n網站行事曆：http
+ s://rotarykn.github.io/#cal
+CATEGORIES:理事會議
+LOCATION:外地例會(待公告)
+URL:https://rotarykn.github.io/#cal
+END:VEVENT
+BEGIN:VEVENT
+UID:2749721dcdd7175550b0@rotarykn.github.io
+DTSTAMP:20261203T055305Z
+DTSTART;TZID=Asia/Taipei:20270203T183000
+DTEND;TZID=Asia/Taipei:20270203T203000
+SUMMARY:例會（第2355次）
+DESCRIPTION:分類：例會時間\n例會次數：第2355次\n待公告\n
+ 網站行事曆：https://rotarykn.github.io/#cal
+CATEGORIES:例會時間
+LOCATION:外地例會(待公告)
+URL:https://rotarykn.github.io/#cal
+END:VEVENT
+BEGIN:VEVENT
+UID:b6d6e748420538b5c39a@rotarykn.github.io
+DTSTAMP:20261203T055305Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270211
+TRANSP:TRANSPARENT
+SUMMARY:休會：春節
+DESCRIPTION:分類：休會\n春節\n網站行事曆：https://rotarykn.git
+ hub.io/#cal
+CATEGORIES:休會
+LOCATION:高雄漢來金冠廳
+URL:https://rotarykn.github.io/#cal
+END:VEVENT
+BEGIN:VEVENT
+UID:0dd9adec4a6dc55576d3@rotarykn.github.io
+DTSTAMP:20261203T055305Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+TRANSP:TRANSPARENT
+SUMMARY:適逢農曆大年初五，休會一次
+DESCRIPTION:分類：休會\n適逢農曆大年初五，休會一次\n網
+ 站行事曆：https://rotarykn.github.io/#cal
+CATEGORIES:休會
+URL:https://rotarykn.github.io/#cal
+END:VEVENT
+BEGIN:VEVENT
+UID:850da81ea18511265a89@rotarykn.github.io
+DTSTAMP:20261203T055305Z
+DTSTART;TZID=Asia/Taipei:20270217T183000
+DTEND;TZID=Asia/Taipei:20270217T203000
+SUMMARY:例會（第2356次）：新春團拜
+DESCRIPTION:分類：例會時間\n例會次數：第2356次\n新春團拜\
+ n網站行事曆：https://rotarykn.github.io/#cal
+CATEGORIES:例會時間
+LOCATION:漢來金冠廳
+URL:https://rotarykn.github.io/#cal
+END:VEVENT
+BEGIN:VEVENT
+UID:ba292a99010ce9e77eda@rotarykn.github.io
+DTSTAMP:20261203T055305Z
+DTSTART;TZID=Asia/Taipei:20270224T183000
+DTEND;TZID=Asia/Taipei:20270224T203000
+SUMMARY:例會（第2357次）
+DESCRIPTION:分類：例會時間\n例會次數：第2357次\n待公告\n
+ 網站行事曆：https://rotarykn.github.io/#cal
+CATEGORIES:例會時間
+LOCATION:漢來金冠廳
+URL:https://rotarykn.github.io/#cal
+END:VEVENT
+BEGIN:VEVENT
+UID:d1bbc3eca258b8c9c863@rotarykn.github.io
+DTSTAMP:20261203T055305Z
+DTSTART;TZID=Asia/Taipei:20270301T183000
+DTEND;TZID=Asia/Taipei:20270301T203000
+SUMMARY:朝陽社授證23週年紀念社慶
+DESCRIPTION:分類：聯合例會\n例會次數：第2358次\n朝陽社授
+ 證23週年紀念社慶\n網站行事曆：https://rotarykn.github.io/#cal
+CATEGORIES:聯合例會
+LOCATION:高雄漢來金鳳廳(待公告)
+URL:https://rotarykn.github.io/#cal
+END:VEVENT
+BEGIN:VEVENT
+UID:eeb052ae6a93a77eeb81@rotarykn.github.io
+DTSTAMP:20261203T055305Z
+DTSTART;TZID=Asia/Taipei:20270303T183000
+DTEND;TZID=Asia/Taipei:20270303T203000
+SUMMARY:國際組懇談會(待確定)
+DESCRIPTION:分類：懇談會\n國際組懇談會(待確定)\n網站行事
+ 曆：https://rotarykn.github.io/#cal
+CATEGORIES:懇談會
+LOCATION:待公告
+URL:https://rotarykn.github.io/#cal
+END:VEVENT
+BEGIN:VEVENT
+UID:4db62374ccbdfc1dc13e@rotarykn.github.io
+DTSTAMP:20261203T055305Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270310
+TRANSP:TRANSPARENT
+SUMMARY:總監盃高爾夫球聯誼賽
+DESCRIPTION:分類：地區活動\n總監盃高爾夫球聯誼賽\n網站
+ 行事曆：https://rotarykn.github.io/#cal
+CATEGORIES:地區活動
+LOCATION:信誼高爾夫球場
+URL:https://rotarykn.github.io/#cal
+END:VEVENT
+BEGIN:VEVENT
+UID:676d651d6665f1b312b2@rotarykn.github.io
+DTSTAMP:20261203T055305Z
+DTSTART;TZID=Asia/Taipei:20270310T173000
+DTEND;TZID=Asia/Taipei:20270310T193000
+SUMMARY:3月份理事會
+DESCRIPTION:分類：理事會議\n3月份理事會\n網站行事曆：http
+ s://rotarykn.github.io/#cal
+CATEGORIES:理事會議
+LOCATION:高雄漢來金冠廳
+URL:https://rotarykn.github.io/#cal
+END:VEVENT
+BEGIN:VEVENT
+UID:128c0ef993cc20359c46@rotarykn.github.io
+DTSTAMP:20261203T055305Z
+DTSTART;TZID=Asia/Taipei:20270310T183000
+DTEND;TZID=Asia/Taipei:20270310T203000
+SUMMARY:待公告
+DESCRIPTION:分類：專題演講\n例會次數：第2359次\n待公告\n
+ 網站行事曆：https://rotarykn.github.io/#cal
+CATEGORIES:專題演講
+LOCATION:高雄漢來金冠廳
+URL:https://rotarykn.github.io/#cal
+END:VEVENT
+BEGIN:VEVENT
+UID:8f03a04b8e1eb5980ef1@rotarykn.github.io
+DTSTAMP:20261203T055305Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270317
+TRANSP:TRANSPARENT
+SUMMARY:西門社授證50週年紀念
+DESCRIPTION:分類：姐妹社交流\n西門社授證50週年紀念\n網站
+ 行事曆：https://rotarykn.github.io/#cal
+CATEGORIES:姐妹社交流
+URL:https://rotarykn.github.io/#cal
+END:VEVENT
+BEGIN:VEVENT
+UID:c3a49f30c33747032546@rotarykn.github.io
+DTSTAMP:20261203T055305Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270318
+TRANSP:TRANSPARENT
+SUMMARY:休會(參加3/15-16西門社50週年社慶)
+DESCRIPTION:分類：休會\n休會(參加3/15-16西門社50週年社慶)\n
+ 網站行事曆：https://rotarykn.github.io/#cal
+CATEGORIES:休會
+URL:https://rotarykn.github.io/#cal
+END:VEVENT
+BEGIN:VEVENT
+UID:a56cee4f5dc79534b371@rotarykn.github.io
+DTSTAMP:20261203T055305Z
+DTSTART;TZID=Asia/Taipei:20270324T183000
+DTEND;TZID=Asia/Taipei:20270324T203000
+SUMMARY:待公告
+DESCRIPTION:分類：專題演講\n例會次數：第2360次\n待公告\n
+ 網站行事曆：https://rotarykn.github.io/#cal
+CATEGORIES:專題演講
+LOCATION:漢來金冠廳
+URL:https://rotarykn.github.io/#cal
+END:VEVENT
+BEGIN:VEVENT
+UID:1b9a0a914a028dfc6301@rotarykn.github.io
+DTSTAMP:20261203T055305Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+TRANSP:TRANSPARENT
+SUMMARY:待公告
+DESCRIPTION:分類：專題演講\n待公告\n網站行事曆：https://rot
+ arykn.github.io/#cal
+CATEGORIES:專題演講
+LOCATION:高雄漢來金冠廳
+URL:https://rotarykn.github.io/#cal
+END:VEVENT
+BEGIN:VEVENT
+UID:d1a5f86478e9f0de5265@rotarykn.github.io
+DTSTAMP:20261203T055305Z
+DTSTART;TZID=Asia/Taipei:20270331T170000
+DTEND;TZID=Asia/Taipei:20270331T190000
+SUMMARY:第52屆籌備會議(待確定)
+DESCRIPTION:分類：社內活動\n第52屆籌備會議(待確定)\n網站
+ 行事曆：https://rotarykn.github.io/#cal
+CATEGORIES:社內活動
+LOCATION:待公告
+URL:https://rotarykn.github.io/#cal
+END:VEVENT
+BEGIN:VEVENT
+UID:431e7a54ee07997aa628@rotarykn.github.io
+DTSTAMP:20261203T055305Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+TRANSP:TRANSPARENT
+SUMMARY:第五週休會
+DESCRIPTION:分類：休會\n第五週休會\n網站行事曆：https://rot
+ arykn.github.io/#cal
+CATEGORIES:休會
+URL:https://rotarykn.github.io/#cal
+END:VEVENT
+BEGIN:VEVENT
+UID:22403ea51dd82b3dbde6@rotarykn.github.io
+DTSTAMP:20261203T055305Z
+DTSTART;TZID=Asia/Taipei:20270407T173000
+DTEND;TZID=Asia/Taipei:20270407T193000
+SUMMARY:4月份理事會
+DESCRIPTION:分類：理事會議\n4月份理事會\n網站行事曆：http
+ s://rotarykn.github.io/#cal
+CATEGORIES:理事會議
+LOCATION:高雄漢來金冠廳
+URL:https://rotarykn.github.io/#cal
+END:VEVENT
+BEGIN:VEVENT
+UID:53e1f2c8530ca0511991@rotarykn.github.io
+DTSTAMP:20261203T055305Z
+DTSTART;TZID=Asia/Taipei:20270407T183000
+DTEND;TZID=Asia/Taipei:20270407T203000
+SUMMARY:例會（第2361次）
+DESCRIPTION:分類：例會時間\n例會次數：第2361次\n待公告\n
+ 網站行事曆：https://rotarykn.github.io/#cal
+CATEGORIES:例會時間
+LOCATION:高雄漢來金冠廳
+URL:https://rotarykn.github.io/#cal
+END:VEVENT
+BEGIN:VEVENT
+UID:565af7b14ecb7a12bd2d@rotarykn.github.io
+DTSTAMP:20261203T055305Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+TRANSP:TRANSPARENT
+SUMMARY:第29屆地區年會
+DESCRIPTION:分類：地區活動\n第29屆地區年會\n網站行事曆：
+ https://rotarykn.github.io/#cal
+CATEGORIES:地區活動
+LOCATION:義大皇家酒店
+URL:https://rotarykn.github.io/#cal
+END:VEVENT
+BEGIN:VEVENT
+UID:12941fb0a47266887aef@rotarykn.github.io
+DTSTAMP:20261203T055305Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270415
+TRANSP:TRANSPARENT
+SUMMARY:休會 (參加地區年會)
+DESCRIPTION:分類：休會\n休會 (參加地區年會)\n網站行事曆
+ ：https://rotarykn.github.io/#cal
+CATEGORIES:休會
+URL:https://rotarykn.github.io/#cal
+END:VEVENT
+BEGIN:VEVENT
+UID:fde6bf49dbab494b376c@rotarykn.github.io
+DTSTAMP:20261203T055305Z
+DTSTART;TZID=Asia/Taipei:20270421T183000
+DTEND;TZID=Asia/Taipei:20270421T203000
+SUMMARY:例會（第2362次）
+DESCRIPTION:分類：例會時間\n例會次數：第2362次\n例會時間\
+ n網站行事曆：https://rotarykn.github.io/#cal
+CATEGORIES:例會時間
+LOCATION:漢來金冠廳
+URL:https://rotarykn.github.io/#cal
+END:VEVENT
+BEGIN:VEVENT
+UID:1deb22b615175d4e65ac@rotarykn.github.io
+DTSTAMP:20261203T055305Z
+DTSTART;TZID=Asia/Taipei:20270428T183000
+DTEND;TZID=Asia/Taipei:20270428T203000
+SUMMARY:例會（第2363次）
+DESCRIPTION:分類：例會時間\n例會次數：第2363次\n例會時間\
+ n網站行事曆：https://rotarykn.github.io/#cal
+CATEGORIES:例會時間
+LOCATION:漢來金冠廳
+URL:https://rotarykn.github.io/#cal
+END:VEVENT
+BEGIN:VEVENT
+UID:1efba89d69e5ed2f8e85@rotarykn.github.io
+DTSTAMP:20261203T055305Z
+DTSTART;TZID=Asia/Taipei:20270505T180000
+DTEND;TZID=Asia/Taipei:20270505T200000
+SUMMARY:母親節眷屬聯歡晚會
+DESCRIPTION:分類：眷屬聯誼\n例會次數：第2364次\n母親節眷
+ 屬聯歡晚會\n網站行事曆：https://rotarykn.github.io/#cal
+CATEGORIES:眷屬聯誼
+LOCATION:待公告
+URL:https://rotarykn.github.io/#cal
+END:VEVENT
+BEGIN:VEVENT
+UID:6585e615968671b7a3f7@rotarykn.github.io
+DTSTAMP:20261203T055305Z
+DTSTART;TZID=Asia/Taipei:20270512T173000
+DTEND;TZID=Asia/Taipei:20270512T193000
+SUMMARY:五月份理事會
+DESCRIPTION:分類：理事會議\n五月份理事會\n網站行事曆：ht
+ tps://rotarykn.github.io/#cal
+CATEGORIES:理事會議
+LOCATION:漢來金冠廳
+URL:https://rotarykn.github.io/#cal
+END:VEVENT
+BEGIN:VEVENT
+UID:af56a7f801949e788461@rotarykn.github.io
+DTSTAMP:20261203T055305Z
+DTSTART;TZID=Asia/Taipei:20270512T183000
+DTEND;TZID=Asia/Taipei:20270512T203000
+SUMMARY:待公告
+DESCRIPTION:分類：專題演講\n例會次數：第2365次\n待公告\n
+ 網站行事曆：https://rotarykn.github.io/#cal
+CATEGORIES:專題演講
+LOCATION:漢來金冠廳
+URL:https://rotarykn.github.io/#cal
+END:VEVENT
+BEGIN:VEVENT
+UID:fc1237324e07cfaff4cf@rotarykn.github.io
+DTSTAMP:20261203T055305Z
+DTSTART;VALUE=DATE:20270514
+DTEND;VALUE=DATE:20270515
+TRANSP:TRANSPARENT
+SUMMARY:高雄中區社授證(待確定)
+DESCRIPTION:分類：聯合例會\n高雄中區社授證(待確定)\n網站
+ 行事曆：https://rotarykn.github.io/#cal
+CATEGORIES:聯合例會
+LOCATION:待公告
+URL:https://rotarykn.github.io/#cal
+END:VEVENT
+BEGIN:VEVENT
+UID:f6053d948827f0f38f8b@rotarykn.github.io
+DTSTAMP:20261203T055305Z
+DTSTART;TZID=Asia/Taipei:20270519T183000
+DTEND;TZID=Asia/Taipei:20270519T203000
+SUMMARY:待公告
+DESCRIPTION:分類：專題演講\n待公告\n網站行事曆：https://rot
+ arykn.github.io/#cal
+CATEGORIES:專題演講
+LOCATION:漢來金冠廳
+URL:https://rotarykn.github.io/#cal
+END:VEVENT
+BEGIN:VEVENT
+UID:68e4488471d88526de6e@rotarykn.github.io
+DTSTAMP:20261203T055305Z
+DTSTART;TZID=Asia/Taipei:20270526T183000
+DTEND;TZID=Asia/Taipei:20270526T203000
+SUMMARY:例會
+DESCRIPTION:分類：例會時間\n例會時間\n網站行事曆：https://
+ rotarykn.github.io/#cal
+CATEGORIES:例會時間
+LOCATION:漢來金冠廳
+URL:https://rotarykn.github.io/#cal
+END:VEVENT
+BEGIN:VEVENT
+UID:3de28133c00eaf45ad6d@rotarykn.github.io
+DTSTAMP:20261203T055305Z
+DTSTART;VALUE=DATE:20270529
+DTEND;VALUE=DATE:20270602
+TRANSP:TRANSPARENT
+SUMMARY:5/30-5/31韓國釜山鎮50週年慶典和交接儀式
+DESCRIPTION:分類：姐妹社交流\n5/30-5/31韓國釜山鎮50週年慶
+ 典和交接儀式\n釜山鎮 RC：\n2027年5月30日（週日）起~6月1
+ 日（星期二）*1977年4月13日成立\n5月30日（週日）歡迎派
+ 對，姐妹3俱樂部聯合會議\n5月31日（週一）姐妹3俱樂部
+ 聯誼小旅行、50週年紀念儀式及會長更替儀式\n6月1日（
+ 週二）無特別官方活動。送至機場\n網站行事曆：https://r
+ otarykn.github.io/#cal
+CATEGORIES:姐妹社交流
+URL:https://rotarykn.github.io/#cal
+END:VEVENT
+BEGIN:VEVENT
+UID:2ec908ca834e959586a9@rotarykn.github.io
+DTSTAMP:20261203T055305Z
+DTSTART;TZID=Asia/Taipei:20270602T183000
+DTEND;TZID=Asia/Taipei:20270602T203000
+SUMMARY:預計休會(待確定)
+DESCRIPTION:分類：休會\n預計休會(待確定)\n網站行事曆：htt
+ ps://rotarykn.github.io/#cal
+CATEGORIES:休會
+URL:https://rotarykn.github.io/#cal
+END:VEVENT
+BEGIN:VEVENT
+UID:5d9fb5f48e6222dcb801@rotarykn.github.io
+DTSTAMP:20261203T055305Z
+DTSTART;TZID=Asia/Taipei:20270609T173000
+DTEND;TZID=Asia/Taipei:20270609T193000
+SUMMARY:6月份理事會(待確定)
+DESCRIPTION:分類：理事會議\n例會次數：第2366次\n6月份理事
+ 會(待確定)\n網站行事曆：https://rotarykn.github.io/#cal
+CATEGORIES:理事會議
+LOCATION:漢來金冠廳
+URL:https://rotarykn.github.io/#cal
+END:VEVENT
+BEGIN:VEVENT
+UID:65f872212ce41551ce76@rotarykn.github.io
+DTSTAMP:20261203T055305Z
+DTSTART;VALUE=DATE:20270616
+DTEND;VALUE=DATE:20270617
+TRANSP:TRANSPARENT
+SUMMARY:例會
+DESCRIPTION:分類：例會時間\n例會時間\n網站行事曆：https://
+ rotarykn.github.io/#cal
+CATEGORIES:例會時間
+URL:https://rotarykn.github.io/#cal
+END:VEVENT
+BEGIN:VEVENT
+UID:16d0b578544f99fb51a3@rotarykn.github.io
+DTSTAMP:20261203T055305Z
+DTSTART;TZID=Asia/Taipei:20270621T110000
+DTEND;TZID=Asia/Taipei:20270621T130000
+SUMMARY:第51屆社慶活動
+DESCRIPTION:分類：社內活動\n第51屆社慶活動\n11:00授證盃高
+ 爾夫球聯誼賽\n19:00歡迎姐妹社晚會\n網站行事曆：https://
+ rotarykn.github.io/#cal
+CATEGORIES:社內活動
+URL:https://rotarykn.github.io/#cal
+END:VEVENT
+BEGIN:VEVENT
+UID:b3beec25dda85c7f652f@rotarykn.github.io
+DTSTAMP:20261203T055305Z
+DTSTART;TZID=Asia/Taipei:20270622T090000
+DTEND;TZID=Asia/Taipei:20270622T110000
+SUMMARY:第51屆社慶活動
+DESCRIPTION:分類：社內活動\n例會次數：第2367次\n第51屆社
+ 慶活動\n09:00~14:00半日遊\n18:00授證51週年紀念暨新舊任社
+ 長交接典禮\n21:00二次會\n網站行事曆：https://rotarykn.github
+ .io/#cal
+CATEGORIES:社內活動
+LOCATION:漢來金龍廳
+URL:https://rotarykn.github.io/#cal
+END:VEVENT
+BEGIN:VEVENT
+UID:785cf5cd29fd23bc2ee3@rotarykn.github.io
+DTSTAMP:20261203T055305Z
+DTSTART;VALUE=DATE:20270623
+DTEND;VALUE=DATE:20270624
+TRANSP:TRANSPARENT
+SUMMARY:休會
+DESCRIPTION:分類：休會\n休會\n網站行事曆：https://rotarykn.git
+ hub.io/#cal
+CATEGORIES:休會
+URL:https://rotarykn.github.io/#cal
+END:VEVENT
+BEGIN:VEVENT
+UID:246fd25b1911b23d4b3a@rotarykn.github.io
+DTSTAMP:20261203T055305Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+TRANSP:TRANSPARENT
+SUMMARY:預計休會(待確定)
+DESCRIPTION:分類：休會\n預計休會(待確定)\n網站行事曆：htt
+ ps://rotarykn.github.io/#cal
+CATEGORIES:休會
+URL:https://rotarykn.github.io/#cal
+END:VEVENT
+END:VCALENDAR
