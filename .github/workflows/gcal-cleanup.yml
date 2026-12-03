@@ -1,0 +1,22 @@
+name: 清理 Google 日曆手動活動（一次性）
+on:
+  push:
+    branches: [claude/project-thread-ptbmwu]
+    paths: [tools/gcal_cleanup.py, tools/gcal_cleanup_ids.txt, .github/workflows/gcal-cleanup.yml]
+permissions:
+  contents: read
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install --quiet google-auth==2.35.0 requests==2.32.3
+      - run: |
+          if [ -s tools/gcal_cleanup_ids.txt ]; then python3 tools/gcal_cleanup.py tools/gcal_cleanup_ids.txt; else python3 tools/gcal_cleanup.py; fi
+        env:
+          GOOGLE_SERVICE_ACCOUNT: ${{ secrets.GOOGLE_SERVICE_ACCOUNT }}
+          GCAL_ID: ${{ secrets.GCAL_ID || vars.GCAL_ID }}
