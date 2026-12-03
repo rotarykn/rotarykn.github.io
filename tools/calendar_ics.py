@@ -15,7 +15,7 @@ FEED = SITE + '/calendar.ics'
 CALNAME = '高雄北區扶輪社行事曆'
 # The club's public Google Calendar that tools/gcal_sync.py writes to. When set, the
 # 「訂閱到 Google 日曆」 button adds that calendar (updates within minutes) instead of calendar.ics.
-GCAL_PUBLIC_ID = ''
+GCAL_PUBLIC_ID = 'rotarykn.d3510@gmail.com'
 
 # Same labels and keyword rules as the page's CATN / calCat().
 CATN = {'dist': '地區活動', 'svc': '社區服務', 'spk': '專題演講', 'fam': '眷屬聯誼', 'club': '社內活動',
@@ -182,7 +182,7 @@ SUB_BAR = (
     '<li>或在 Google 日曆左側「其他日曆」旁按 ＋ →「透過網址新增」，貼上 <code>' + FEED + '</code>。</li>'
     '<li>完成後手機上的 Google 日曆會自動出現「' + CALNAME + '」（若沒看到，到 App 設定裡把這個日曆的「同步處理」打開）。</li>'
     '<li>iPhone 內建行事曆：用手機按「iPhone／Outlook 訂閱」→「訂閱」即可。</li>'
-    '</ol>網站行事曆更新後，Google 日曆通常要過幾小時到一天才會自動更新。</details>'
+    '</ol>' + ('用「📅 訂閱到 Google 日曆」按鈕加入的，網站更新後幾分鐘內就會同步；用網址訂閱的（第 2、4 項）要過幾小時到一天才會更新。' if GCAL_PUBLIC_ID else '網站行事曆更新後，Google 日曆通常要過幾小時到一天才會自動更新。') + '</details>'
     '</div>'
 )
 
