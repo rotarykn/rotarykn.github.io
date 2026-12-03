@@ -4,7 +4,7 @@
 Runs in GitHub Actions after each sync (.github/workflows/gcal-sync.yml).
 Needs:
   GOOGLE_SERVICE_ACCOUNT  repository secret: the service account's JSON key
-  GCAL_ID                 repository variable: the Google Calendar ID
+  GCAL_ID                 repository secret or variable: the Google Calendar ID
                           (the calendar is shared with the service account as
                           「變更活動」/ "Make changes to events")
 
