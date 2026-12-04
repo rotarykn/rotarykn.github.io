@@ -69,3 +69,9 @@ function doPost(e) {
 function doGet() {
   return out_({ ok: true, service: 'rotarykn-join' });
 }
+
+// Run once from the editor: creates the header row and asks for permissions.
+function setup() {
+  sheet_();
+  Logger.log('mail quota: ' + MailApp.getRemainingDailyQuota());
+}
