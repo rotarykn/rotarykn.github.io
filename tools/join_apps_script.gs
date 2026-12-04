@@ -43,7 +43,9 @@ function out_(o) {
 
 function clean_(v) {
   v = String(v == null ? '' : v).slice(0, 1000);
-  return /^[=+\-@]/.test(v) ? "'" + v : v; // stop spreadsheet formula injection
+  if (/^[=+\-@]/.test(v)) return "'" + v; // stop spreadsheet formula injection
+  if (/^[\d\s()#-]+$/.test(v) && !/^\d{4}-\d{2}-\d{2}$/.test(v)) return "'" + v; // keep phone numbers' leading 0
+  return v;
 }
 
 function doPost(e) {
@@ -80,7 +82,7 @@ function setup() {
 }
 
 // ---------- 匯出 Word 申請書（照原本紙本格式） ----------
-var TEMPLATE_ID = '13pPan421b7yIWXSHhUWZ9EbUiBsgTKwbutsm7jizbqw'; // Google 文件「入社申請書範本（請勿刪除）」
+var TEMPLATE_ID = '1oK4QzqdfphTYi_iOC4Tt0TLBxntaJztm'; // Word 檔「入社申請書範本（請勿刪除）.docx」，內含 {{欄位}} 記號
 var WORD_FOLDER = '入社申請書（Word）';
 
 function onOpen() {
@@ -111,7 +113,7 @@ function ymd_(v) {
 }
 function full_(v, blank) {
   var a = ymd_(v);
-  return a ? a[0] + ' 年 ' + a[1] + ' 月 ' + a[2] + ' 日' : (v ? String(v) : blank);
+  return a ? a[0] + '年' + a[1] + '月' + a[2] + '日' : (v ? String(v) : blank);
 }
 
 function exportRow_(r) {
@@ -133,19 +135,17 @@ function exportRow_(r) {
   var folder = folders.hasNext() ? folders.next() : DriveApp.createFolder(WORD_FOLDER);
   var stamp = (ymd_(d.ts) || []).map(function (n) { return n < 10 ? '0' + n : n; }).join('');
   var name = '入社申請書_' + (d.name || '未填姓名') + (stamp ? '_' + stamp : '');
-  var copy = DriveApp.getFileById(TEMPLATE_ID).makeCopy(name + '（暫存）', folder);
-  var doc = DocumentApp.openById(copy.getId()), body = doc.getBody();
-  Object.keys(d).forEach(function (k) {
-    var v = String(d[k] == null ? '' : d[k]).replace(/\\/g, '\\\\').replace(/\$/g, '\\$');
-    body.replaceText('\\{\\{' + k + '\\}\\}', v);
+  // Fill the original Word file directly (unzip, replace {{key}} in document.xml, zip) so the layout stays exactly the same.
+  var esc = function (v) { return String(v == null ? '' : v).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;'); };
+  var parts = Utilities.unzip(DriveApp.getFileById(TEMPLATE_ID).getBlob().setContentType('application/zip'));
+  var out = parts.map(function (b) {
+    if (b.getName() !== 'word/document.xml') return b;
+    var xml = b.getDataAsString('UTF-8').replace(/\{\{([a-z_]+)\}\}/g, function (m, k) { return esc(d[k]); });
+    return Utilities.newBlob(xml, 'application/xml', 'word/document.xml');
   });
-  body.replaceText('\\{\\{[a-z_]+\\}\\}', '');
-  doc.saveAndClose();
-  var blob = UrlFetchApp.fetch('https://docs.google.com/document/d/' + copy.getId() + '/export?format=docx', {
-    headers: { Authorization: 'Bearer ' + ScriptApp.getOAuthToken() }
-  }).getBlob().setName(name + '.docx');
+  var blob = Utilities.zip(out, name + '.docx')
+    .setContentType('application/vnd.openxmlformats-officedocument.wordprocessingml.document');
   var file = folder.createFile(blob);
-  copy.setTrashed(true);
   var col = COLS.length; // Word申請書
   sh.getRange(r, col).setValue(file.getUrl());
   return { name: name, url: file.getUrl(), dl: 'https://drive.google.com/uc?export=download&id=' + file.getId() };
