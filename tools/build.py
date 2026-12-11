@@ -142,7 +142,8 @@ def main(src, out):
     # YouTube videos play inside the photo tile instead of opening a new tab.
     t = sub_once(r"v\.append\(el\('span','pl','▶'\),el\('span','c5l','觀看影片'\)\);return v\}",
                  lambda m: m.group(0)[:-len('return v}')] + YT_INLINE_JS + 'return v}', t, 'video tile')
-    t = sub_once(r'<title>高雄北區扶輪社</title>', '<title>高雄北區扶輪社</title>' + og, t, 'title')
+    # The public title is always the club name, whatever the artifact's own title is.
+    t = sub_once(r'<title>[^<]*</title>', lambda m: '<title>高雄北區扶輪社</title>' + og, t, 'title')
     t = sub_once(r"renderMembers\(\);route\(\);Object\.keys\(YF\)",
                  lambda m: 'renderMembers();route();' + DEEPLINK_JS + 'Object.keys(YF)', t, 'startup code')
 
