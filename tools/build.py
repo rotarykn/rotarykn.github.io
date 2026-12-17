@@ -6,7 +6,7 @@ editing back end. Download its published files into SRC (index.html, data/, img/
 then run:  python3 tools/build.py SRC .
 
 What it changes for the public copy:
-- removes private member fields (birthday, spouse, spouse birthday, RI number)
+- removes the private member field RI number (birthdays and spouse info stay public, user decided 2026-12-17)
 - removes the admin link
 - points the "分享到 FB" button at a per-post page, p/<id>.html
 - lets https://rotarykn.github.io/#ev-<id> open that post directly
@@ -22,7 +22,7 @@ from pwa import add_pwa
 
 SITE = 'https://rotarykn.github.io'
 ARTIFACT = 'https://claude.ai/artifact/YADtXb155N8ELUqTMrMS5Y'
-PRIVATE_MEMBER_FIELDS = ('bd', 'spouse', 'sbd', 'ri')
+PRIVATE_MEMBER_FIELDS = ('ri',)
 
 # Runs inside the page's main script, so it can see S, evTab, evYr, route and renderEvents.
 DEEPLINK_JS = (
