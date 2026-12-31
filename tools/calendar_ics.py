@@ -109,6 +109,8 @@ def events(cal):
             desc.append('例會次數：第%s次' % x['no'])
         if t:
             desc.append(t)
+        if x.get('dr'):
+            desc.append('服裝：' + x['dr'].strip())
         desc.append('網站行事曆：' + SITE + '/#cal')
         e = ymd(x.get('e') or '')
         tm = None if (e and e > d) else cal_times(x, d)
